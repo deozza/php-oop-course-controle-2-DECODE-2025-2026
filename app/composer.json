@@ -1,13 +1,10 @@
 {
     "name": "root/html",
-    "type": "library",
-    "require-dev": {
-        "fakerphp/faker": "^1.24"
-    },
+    "type": "project",
+    "require": {},
     "autoload": {
         "psr-4": {
-            "Root\\Html\\": "src/"
+            "App\\": "api/"
         }
-    },
-    "require": {}
+    }
 }
