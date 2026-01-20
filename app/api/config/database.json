@@ -1,0 +1,7 @@
+{
+  "host": "php-oop-exercice-db",
+  "user": "root",
+  "db": "blog",
+  "password": "password",
+  "port": 3306
+}
