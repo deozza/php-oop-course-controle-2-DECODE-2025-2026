@@ -1,0 +1,48 @@
+[
+  {
+    "path": "/API/blogs",
+    "method": "GET",
+    "controller": "API\\Blogs\\GetBlogsController"
+  },
+  {
+    "path": "/API/blogs",
+    "method": "POST",
+    "controller": "API\\Blogs\\PostBlogController"
+  },
+  {
+    "path": "/API/blogs/{id}",
+    "method": "GET",
+    "controller": "API\\NewBlogController"
+  },
+  {
+    "path": "/API/users",
+    "method": "POST",
+    "controller": "API\\Users\\PostUserController"
+  },
+  {
+    "path": "/API/users/:id",
+    "method": "GET",
+    "controller": "API\\Users\\GetUserController"
+  },
+  {
+    "path": "/API/users/:id",
+    "method": "DELETE",
+    "controller": "API\\Users\\DeleteUserController"
+  },
+  {
+    "path": "/API/users",
+    "method": "GET",
+    "controller": "API\\Users\\GetUsersController"
+  },
+
+  {
+    "path": "/",
+    "method": "GET",
+    "controller": "HomeController"
+  },
+  {
+    "path": "/test",
+    "method": "GET",
+    "controller": "LoginController"
+  }
+]
