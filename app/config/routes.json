@@ -1,0 +1,52 @@
+[
+  {
+    "path": "/api/posts",
+    "method": "GET",
+    "controller": "Api\\PostController"
+  },
+  {
+    "path": "/api/posts/:id",
+    "method": "GET",
+    "controller": "Api\\PostController"
+  },
+  {
+    "path": "/api/posts",
+    "method": "POST",
+    "controller": "Api\\PostController"
+  },
+  {
+    "path": "/api/posts/:id/comments",
+    "method": "POST",
+    "controller": "Api\\CommentController"
+  },
+  {
+    "path": "/api/auth/login",
+    "method": "POST",
+    "controller": "Api\\AuthController"
+  },
+  {
+    "path": "/api/auth/register",
+    "method": "POST",
+    "controller": "Api\\AuthController"
+  },
+  {
+    "path": "/api/auth/logout",
+    "method": "POST",
+    "controller": "Api\\AuthController"
+  },
+  {
+    "path": "/api/users/:id/posts",
+    "method": "GET",
+    "controller": "Api\\UserController"
+  },
+  {
+    "path": "/api/profile",
+    "method": "GET",
+    "controller": "Api\\ProfileController"
+  },
+  {
+    "path": "/api/profile",
+    "method": "PUT",
+    "controller": "Api\\ProfileController"
+  }
+]

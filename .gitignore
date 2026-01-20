@@ -3,3 +3,8 @@
 /mysql/*
 !/mysql/.gitkeep
 /app/vendor/*
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
